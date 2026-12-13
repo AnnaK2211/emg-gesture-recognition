@@ -1,0 +1,9 @@
+EMG_data_for_gestures-master/
+*.zip
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+.cache/
+.vscode/
